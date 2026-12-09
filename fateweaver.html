@@ -3,63 +3,138 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#0e0e0f" />
   <title>Fateweaver | Tyler Eisner</title>
+  <meta name="description" content="Fateweaver: a roguelike action RPG prototype built in Unity by a team of three. Case study by Tyler Eisner." />
+  <link rel="icon" type="image/png" href="/assets/web/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" />
   <link rel="stylesheet" href="/styles.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-    <header class="site-header">
-        <nav class="nav container">
-        <a class="brand" href="/">Tyler Eisner</a>
-        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
-        <ul id="nav-menu" class="nav-menu">
-            <li><a href="https://github.com/tyty-04" class="btn" aria-label="GitHub">
-            <i class="fab fa-github"></i>
-            </a></li>
-            <li><a href="https://www.linkedin.com/in/tyler-eisner/" class="btn" aria-label="LinkedIn">
-            <i class="fab fa-linkedin"></i>
-            </a></li>
-            <li><a href="mailto:tylerseisner@gmail.com" class="btn" aria-label="Email">
-            <i class="fas fa-envelope"></i>
-            </a></li>
-        </ul>
-        </nav>
-    </header>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></symbol>
+  </svg>
 
-  <main class="container">
-    <h1>Fateweaver</h1>
-    <p>The idea of fateweaver was to combine the in depth build crafting of MMORPGs with the fast paced gameplay of ARPGs. We wanted to create a game where players could experience the leveling and endgame of something like World of Warcraft in the roughly hour long runs of a rougelike. Read the full design document for more details.</p>
-    <a class="btn btn-ghost" href="assets/Fateweaver_Design_Doc.pdf">Design Document</a>
-      
-    <section class="download">
-      <p>Want to try the prototype? Download the build below:</p>
-      <a href="/downloads/Fateweaver.zip" class="btn btn-ghost" download>
-        Fateweaver (Windows)
-      </a>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="/"><img class="brand-mark" src="/assets/web/logo.png" alt="" width="66" height="66" /><span class="brand-name">Tyler Eisner</span></a>
+      <ul class="nav-links">
+        <li><a href="/#experience">Experience</a></li>
+        <li><a href="/#projects">Projects</a></li>
+        <li class="hide-sm"><a href="/#about">About</a></li>
+        <li><a class="nav-cta" href="/assets/Tyler_Eisner_Resume.pdf">Resume</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+    <section class="case-hero">
+      <a class="back-link" href="/#projects"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg> All projects</a>
+      <h1>Fateweaver</h1>
+      <p class="lead">A roguelike action RPG that packs the deep build-crafting of an ARPG's leveling and endgame into a compact single run.</p>
+
+      <dl class="case-facts">
+        <div><dt>Role</dt><dd>Lead developer &amp; designer</dd></div>
+        <div><dt>Team</dt><dd>3 people</dd></div>
+        <div><dt>Timeline</dt><dd>Oct 2024 – May 2025</dd></div>
+        <div><dt>Stack</dt><dd>Unity, C#</dd></div>
+      </dl>
+
+      <div class="case-actions">
+        <a class="btn btn-primary" href="/downloads/Fateweaver.zip" download>
+          <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Download for Windows
+        </a>
+        <a class="btn btn-ghost" href="/assets/Fateweaver_Design_Doc.pdf">
+          <svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> Design document (PDF)
+        </a>
+      </div>
+
+      <figure class="case-cover">
+        <img src="/assets/web/fateweaver-cover.jpg" alt="Fateweaver gameplay: the player facing a large monster, with the health, mana and ability bar HUD" width="1600" height="900" />
+      </figure>
     </section>
 
-    <section class="gallery">
-      <div class="gallery-grid">
-        <img src="/assets/Fateweaver1.jpg" alt="Fateweaver" loading="lazy">
-        <img src="/assets/Fateweaver4.png" alt="Fateweaver" loading="lazy">
-        <img src="/assets/Fateweaver2.jpg" alt="Fateweaver" loading="lazy">
-        <img src="/assets/Fateweaver3.jpg" alt="Fateweaver" loading="lazy">
+    <section class="case-section reveal">
+      <h2>The idea</h2>
+      <div class="case-body">
+        <p>Fateweaver seeks to streamline the leveling and gearing process in MMOs and ARPGs into a repeatable
+          roguelike system. The goal is to capture the excitement of putting a build together and seeing it in action
+          at endgame while blasting through fast-paced combat and bosses. The player will get the challenge of
+          creating a proper build while dealing with the randomization of roguelikes and then get to see it all come
+          together in a roughly hour-long session.</p>
+        <p>We built the demo as a three-person team in the UChicago Game Design development track and showcased the playable prototype at a UGD event for more than 30 students and faculty.</p>
       </div>
     </section>
 
-    <section class="what-i-did">
-      <h2>What I Did</h2>
-      <ul>
-        <li>Designed core mechanics</li>
-        <li>Wrote design document</li>
-        <li>Character controls</li>
-        <li>Enemy behavior</li>
-        <li>Abilities and leveling system</li>
-      </ul>
+    <section class="case-section reveal">
+      <h2>What I built</h2>
+      <div class="case-body">
+        <ul class="feature-list">
+          <li>
+            <h3>Combat system</h3>
+            <p>Character controls and attacks. The combat design splits each attack into startup, active and cooldown frames, and each attack has its own hitstun, knockback, damage and hitbox size.</p>
+          </li>
+          <li>
+            <h3>Progression</h3>
+            <p>Abilities and a leveling system in which players earn skill points and unlock branching, ARPG-style abilities as a run goes on.</p>
+          </li>
+          <li>
+            <h3>Enemy behavior</h3>
+            <p>Enemy AI for distinct archetypes to provide varied challenges for the player.</p>
+          </li>
+          <li>
+            <h3>Design document</h3>
+            <p>A 20-page design document covering gameplay, mechanics and narrative, which served as the team's shared reference.</p>
+          </li>
+        </ul>
+      </div>
     </section>
 
-  <footer class="site-footer container">
-    <small>© <span id="year"></span> Tyler Eisner</small>
+    <section class="case-section reveal">
+      <h2>From paper to playable</h2>
+      <div class="case-body">
+        <p>Before writing any code, we tested combat rules on paper: cut-out hitboxes on a grid, with written rules for movement, damage and knockback. That let us find what felt good before committing to an implementation, and the notes became the basis for the design document.</p>
+        <div class="gallery" style="margin-top:2rem">
+          <figure>
+            <img src="/assets/web/fateweaver-2.jpg" alt="Paper prototype: cut-out hexagonal hitboxes for the player and enemies on a grid" loading="lazy" width="1200" height="900" />
+          </figure>
+          <figure>
+            <img src="/assets/web/fateweaver-3.jpg" alt="Paper prototype next to handwritten combat rules" loading="lazy" width="1200" height="900" />
+          </figure>
+          <figure class="wide">
+            <img src="/assets/web/fateweaver-sketches.jpg" alt="Handwritten design notes on attack frames and enemy archetypes, with sketches of the game's HUD and levels" loading="lazy" width="1600" height="1500" />
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="contact">
+    <div class="container">
+      <h2>Let's talk.</h2>
+      <a class="contact-email" href="mailto:tylerseisner@gmail.com">tylerseisner@gmail.com</a>
+      <div class="footer-row">
+        <small>© <span id="year">2026</span> Tyler Eisner</small>
+        <div class="socials">
+          <a class="icon-link" href="https://github.com/tyty-04" aria-label="GitHub" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a>
+          <a class="icon-link" href="https://www.linkedin.com/in/tyler-eisner/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+          <a class="icon-link" href="mailto:tylerseisner@gmail.com" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a>
+        </div>
+      </div>
+    </div>
   </footer>
+
+  <script src="/main.js" defer></script>
 </body>
 </html>

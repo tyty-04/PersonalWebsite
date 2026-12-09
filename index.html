@@ -2,86 +2,210 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Tyler Eisner — Portfolio</title>
-  <meta name="description" content="Tyler Eisner's Portfolio" />
-  <link rel="preload" href="assets/me.jpg" as="image" />
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#0e0e0f" />
+  <title>Tyler Eisner | Software Engineer</title>
+  <meta name="description" content="Tyler Eisner is a software engineer and Computer Science student at the University of Chicago, most recently a Software Engineer Intern at Microsoft building AI and data tooling for Xbox." />
+  <meta property="og:title" content="Tyler Eisner | Software Engineer" />
+  <meta property="og:description" content="Software engineer and CS student at UChicago. Cloud, AI, web, mobile, research software and games." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="/assets/web/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></symbol>
+  </svg>
+
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <nav class="nav container">
-      <a class="brand" href="/">Tyler Eisner</a>
-      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
-      <ul id="nav-menu" class="nav-menu">
-        <li><a href="https://github.com/tyty-04" class="btn" aria-label="GitHub">
-        <i class="fab fa-github"></i>
-        </a></li>
-        <li><a href="https://www.linkedin.com/in/tyler-eisner/" class="btn" aria-label="LinkedIn">
-        <i class="fab fa-linkedin"></i>
-        </a></li>
-        <li><a href="mailto:tylerseisner@gmail.com" class="btn" aria-label="Email">
-        <i class="fas fa-envelope"></i>
-        </a></li>
+  <header class="site-header brand-on-scroll">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="/"><img class="brand-mark" src="/assets/web/logo.png" alt="" width="66" height="66" /><span class="brand-name">Tyler Eisner</span></a>
+      <ul class="nav-links">
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li class="hide-sm"><a href="#about">About</a></li>
+        <li><a class="nav-cta" href="/assets/Tyler_Eisner_Resume.pdf">Resume</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="main">
-    <section class="hero container">
-      <img class="hero-avatar" src="assets/me.jpg" alt="Photo of Tyler"/>
-      <div>
-        <h1>Hi, I’m Tyler.</h1>
-        <p>I'm a 3rd year Computer Science major and Media Arts and Design minor at The University of Chicago from Winston-Salem, NC. I have a passion for coding and creating, and love to challenge myself and learn new things through problem solving. 
-        </p>
-        <a class="btn btn-ghost" href="assets/Tyler_Eisner_Resume.pdf">Resume</a>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1><em>Tyler Eisner</em></h1>
+          <p class="eyebrow">CS @ UChicago · Class of 2027</p>
+          <p class="lead">
+            Hey! I'm Tyler, a Computer Science student at the University of Chicago with a minor in Media Arts and Design.
+            I love working on all sorts of challenging problems that require both interesting engineering and an eye for design.
+            Most recently I shipped <strong>an AI anomaly-detection agent for Xbox at Microsoft</strong>. Before that, I built
+            <strong>VR software for a neuroscience lab</strong> and <strong>dialogue tech for an indie game studio</strong>.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="/assets/Tyler_Eisner_Resume.pdf">
+              <svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> Resume
+            </a>
+            <a class="btn btn-ghost" href="mailto:tylerseisner@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> Get in touch</a>
+            <span class="spacer"></span>
+            <a class="icon-link" href="https://github.com/tyty-04" aria-label="GitHub" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a>
+            <a class="icon-link" href="https://www.linkedin.com/in/tyler-eisner/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+          </div>
+        </div>
+        <figure class="portrait">
+          <div class="portrait-frame"><img src="/assets/web/me.jpg" alt="Portrait of Tyler Eisner" width="488" height="725" /></div>
+          <figcaption>Winston-Salem, NC → Chicago, IL</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section id="projects" class="container section">
-      <h2>Projects and Experience</h2>
-      <div class="grid cards">
-        <article class="card reveal">
-          <h3>Harvest of Names</h3>
-          <p>As part of a summer internship working on Harvest of Names, a currently unreleased JRPG, I designed and developed a custom interpreter script for YarnSpinner in Unity. I also created an early implementation of a day-night cycle and calendar. Learn more about Harvest of Names <a href="https://www.sevakhusid.games/ha-na" target="_blank" rel="noopener">here</a>.</p>
-          <div class="tags"><span>Unity</span><span>C#</span></div>
-        </article>
-        <article class="card reveal">
-          <h3>Fateweaver</h3>
-          <p>I was the lead developer for Fateweaver, a prototype ARPG rougelike created by a 3-man team as part of the UChicago Game Design development track. I wrote a 20 page design document for the game as well as programmed the core gameplay mechanincs such as combat and progression. See more <a href="/fateweaver" class="project-link">here</a>.</p>
-          <div class="tags"><span>Unity</span><span>C#</span></div>
-        </article>
-        <article class="card reveal">
-          <h3>Destiny 2 Loadout Randomizer</h3>
-          <p>For a web development hackathon I created a loadout randomizer for the game Destiny 2. The website interfaced with the Destiny API to view the player's inventory and randomly select new items for their loadout.</p>
-          <div class="tags"><span>JavaScript</span><span>HTML/CSS</span><span>APIs</span></div>
-        </article>
-        <article class="card reveal">
-          <h3>Shell Game Eye Tracker</h3>
-          <p>As part of an internship at APEX Lab at UChicago, I created a VR version of the well known <a href="https://en.wikipedia.org/wiki/Shell_game" target="_blank" rel="noopener">shell game</a> to be used in eye tracking experiments. While playing, the game interfaced with python lab streaming layer code to record data on where the player looked.</p>
-          <div class="tags"><span>Virtual Reality</span><span>Unity</span><span>C#</span><span>Python</span></div>
-        </article>
-        <article class="card reveal">
-          <h3>Supplyve QA App</h3>
-          <p>For my gap year I interned at a startup called Supplyve. While there, I created a mobile screen recording app with features for internal QA such as easy pausing, timestamping, and more for easy bug reporting and testing.</p>
-          <div class="tags"><span>Flutter</span><span>Dart</span><span>Android</span></div>
-        </article>
-        <article class="card reveal">
-          <h3>EssayHub</h3>
-          <p>I developed a website for organizing college essays as part of a 3-man team for a hackathon. I worked on the essay manager part of the website. Check it out <a href="https://essayhub.netlify.app/" target="_blank" rel="noopener">here</a>.</p>
-          <div class="tags"><span>React</span><span>JavaScript</span><span>Firebase</span></div>
-        </article>
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2><span class="section-index">01</span>Experience</h2>
+        </div>
+        <ol class="timeline">
+          <li class="role reveal">
+            <div class="role-when"><span>Jun – Aug 2026</span><span>Seattle, WA</span></div>
+            <div>
+              <span class="role-kind">Cloud &amp; AI</span>
+              <h3>Software Engineer Intern <span class="at">· Microsoft</span></h3>
+              <p>Designed and shipped an AI anomaly-detection agent for the Xbox purchase platform that watches error-rate trends and writes human-readable reports. I built the KQL data pipeline behind it, which monitors 2.5B requests a day across 170 operations and 700+ error codes. I also deployed the agent, pipeline and a React dashboard to Azure, where the whole job runs hourly.</p>
+              <ul class="tags"><li>KQL</li><li>Azure</li><li>Foundry</li><li>Container Apps</li><li>React</li></ul>
+            </div>
+          </li>
+          <li class="role reveal">
+            <div class="role-when"><span>Jun – Aug 2025</span><span>Remote</span></div>
+            <div>
+              <span class="role-kind">Games</span>
+              <h3>Game Development Intern <span class="at">· Servellina Games</span></h3>
+              <p>Designed and built a custom dialogue interpreter for YarnSpinner in Unity for <a href="https://www.sevakhusid.games/ha-na" target="_blank" rel="noopener">Harvest of Names</a>, an upcoming JRPG, and helped build core gameplay systems such as exploration and abilities.</p>
+              <ul class="tags"><li>C#</li><li>Unity</li><li>YarnSpinner</li></ul>
+            </div>
+          </li>
+          <li class="role reveal">
+            <div class="role-when"><span>Jul – Aug 2024</span><span>Chicago, IL</span></div>
+            <div>
+              <span class="role-kind">Research</span>
+              <h3>VR Development Intern <span class="at">· Apex Lab @ UChicago</span></h3>
+              <p>Built a VR application for neuroscience eye-tracking experiments on a Varjo headset, and wrote Python Lab Streaming Layer code to time and log gaze data during each session.</p>
+              <ul class="tags"><li>Unity</li><li>C#</li><li>Python</li><li>VR / eye tracking</li></ul>
+            </div>
+          </li>
+          <li class="role reveal">
+            <div class="role-when"><span>Mar – May 2023</span><span>Jerusalem, Israel</span></div>
+            <div>
+              <span class="role-kind">Mobile</span>
+              <h3>App Development Intern <span class="at">· Supplyve</span></h3>
+              <p>Built a Flutter and ffmpeg screen-recording app for internal QA, with pausing and timestamping to make bug reports faster, plus a Python script for reading inventory data.</p>
+              <ul class="tags"><li>Flutter</li><li>Dart</li><li>ffmpeg</li><li>Python</li></ul>
+            </div>
+          </li>
+          <li class="role reveal">
+            <div class="role-when"><span>Mar 2024 – Present</span><span>Chicago, IL</span></div>
+            <div>
+              <span class="role-kind">Leadership</span>
+              <h3>Board Member <span class="at">· UChicago Game Design</span></h3>
+              <p>Organize and lead the club's Design &amp; Development track, teaching new students how to make games.</p>
+            </div>
+          </li>
+          <li class="role reveal">
+            <div class="role-when"><span>Oct 2025 – Present</span><span>Chicago, IL</span></div>
+            <div>
+              <span class="role-kind">Leadership</span>
+              <h3>Team Captain <span class="at">· UChicago Ultimate Frisbee</span></h3>
+              <p>Captain a 10-person club team: running practices and coordinating the team at tournaments.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2><span class="section-index">02</span>Projects</h2>
+        </div>
+        <div class="projects">
+          <article class="project reveal">
+            <div class="project-media">
+              <img src="/assets/web/fateweaver-cover.jpg" alt="Fateweaver gameplay: the player facing a large monster, with health, mana and ability bars" loading="lazy" width="1600" height="900" />
+            </div>
+            <div class="project-body">
+              <span class="project-meta">Game prototype · Team of 3 · 2024–25</span>
+              <h3><a href="/fateweaver">Fateweaver</a></h3>
+              <p>A roguelike action RPG that packs MMO-style build-crafting into hour-long runs. I was lead developer: I wrote the 20-page design doc and programmed the combat and progression systems.</p>
+              <div class="project-foot">
+                <ul class="tags"><li>Unity</li><li>C#</li><li>Game design</li></ul>
+                <span class="project-cta">Learn more <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
+              </div>
+            </div>
+          </article>
+          <article class="project reveal">
+            <div class="project-media">
+              <img src="/assets/web/essayhub-cover.jpg" alt="EssayHub features: easy setup, navigation, file manager and saved progress" loading="lazy" width="1440" height="810" />
+            </div>
+            <div class="project-body">
+              <span class="project-meta">Web app · Hackathon · Team of 3</span>
+              <h3><a href="https://essayhub.netlify.app/" target="_blank" rel="noopener">EssayHub</a></h3>
+              <p>A web app that helps students organize their college application essays. I built the essay manager, where users create and organize their essays across applications.</p>
+              <div class="project-foot">
+                <ul class="tags"><li>React</li><li>JavaScript</li><li>Firebase</li></ul>
+                <span class="project-cta">Live site <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="about-text">
+          <h2 style="margin-bottom:1.5rem"><span class="section-index">03</span>About</h2>
+          <p>I'm from <strong>Winston-Salem, North Carolina</strong>, and I study <strong>Computer Science at the University of Chicago</strong>, with a minor in Media Arts and Design.</p>
+          <p>I learn best by building, and the work I enjoy most pushes me into something new. So far that's meant a cloud monitoring agent, a mobile app, an eye-tracking experiment, a dialogue system, and whatever comes next.</p>
+          <p>Away from the keyboard, I captain UChicago's club <strong>Ultimate Frisbee</strong> team and help run <strong>UChicago Game Design</strong>.</p>
+        </div>
+        <dl class="toolbox reveal">
+          <div><dt>Languages</dt><dd><ul class="tags"><li>Python</li><li>C#</li><li>Java</li><li>JavaScript</li><li>C</li><li>C++</li><li>Dart</li><li>HTML/CSS</li></ul></dd></div>
+          <div><dt>Frameworks</dt><dd><ul class="tags"><li>React</li><li>Node.js</li><li>Flutter</li><li>Unity</li></ul></dd></div>
+          <div><dt>Cloud &amp; tools</dt><dd><ul class="tags"><li>Azure</li><li>Google Cloud</li><li>Firebase</li><li>Git</li><li>Claude Code</li><li>Visual Studio</li><li>IntelliJ</li></ul></dd></div>
+          <div><dt>Coursework</dt><dd><ul class="tags"><li>Algorithms</li><li>Systems Programming</li><li>Computer Security</li><li>Machine Learning</li><li>Functional Programming</li><li>Computer Graphics</li><li>Data Science</li><li>Discrete Math</li></ul></dd></div>
+        </dl>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer container">
-    <small>© <span id="year"></span> Tyler Eisner</small>
+  <footer class="contact">
+    <div class="container">
+      <h2>Let's talk.</h2>
+      <a class="contact-email" href="mailto:tylerseisner@gmail.com">tylerseisner@gmail.com</a>
+      <div class="footer-row">
+        <small>© <span id="year">2026</span> Tyler Eisner</small>
+        <div class="socials">
+          <a class="icon-link" href="https://github.com/tyty-04" aria-label="GitHub" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a>
+          <a class="icon-link" href="https://www.linkedin.com/in/tyler-eisner/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+          <a class="icon-link" href="mailto:tylerseisner@gmail.com" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a>
+        </div>
+      </div>
+    </div>
   </footer>
 
-  <script src="main.js" defer></script>
+  <script src="/main.js" defer></script>
 </body>
 </html>
