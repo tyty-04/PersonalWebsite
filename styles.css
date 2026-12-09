@@ -60,7 +60,7 @@ p { margin: 0; }
 }
 .nav { display: flex; align-items: center; justify-content: space-between; height: 4rem; gap: 1rem; }
 .brand { white-space: nowrap; flex: none; font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; text-decoration: none; letter-spacing: -0.01em; display: inline-flex; align-items: center; gap: .55rem; }
-.brand-mark { flex: none; width: 1.6rem; height: 1.6rem; }
+.brand-mark { flex: none; width: 1.75rem; height: 1.75rem; border-radius: 50%; box-shadow: 0 0 0 1px var(--line-strong); }
 /* Home page: brand stays hidden until the hero scrolls out of view */
 .js .site-header.brand-on-scroll .brand { opacity: 0; visibility: hidden; transform: translateY(-6px); transition: opacity .25s ease, transform .25s ease, visibility 0s linear .25s; }
 .js .site-header.brand-on-scroll.scrolled .brand { opacity: 1; visibility: visible; transform: none; transition: opacity .25s ease, transform .25s ease, visibility 0s; }
