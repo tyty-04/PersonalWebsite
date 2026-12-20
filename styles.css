@@ -283,3 +283,80 @@ p { margin: 0; }
   .js .reveal { opacity: 1; transform: none; transition: none; }
   .project, .project-media img, .btn { transition: none; }
 }
+
+/* 13) Travel map ----------------------------------------------------------- */
+.travel-hero { padding-bottom: 2rem; }
+.case-facts.travel-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+.travel-map-wrap { margin-top: .5rem; }
+.travel-map {
+  height: clamp(320px, 58vw, 640px);
+  border-radius: var(--radius); border: 1px solid var(--line-strong);
+  background: #0b0b0c; overflow: hidden; z-index: 0;
+}
+.travel-map-hint { font-family: var(--font-mono); font-size: .72rem; color: var(--muted); margin-top: .7rem; text-align: right; }
+
+/* Push pin: red head + short needle, anchored at the needle tip */
+.pin { background: none; border: 0; }
+.pin-head {
+  position: absolute; left: 3px; top: 0; width: 16px; height: 16px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ff7a7f 0 18%, var(--accent) 45%, #8f0f15 100%);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, .6);
+  transition: transform .15s ease;
+}
+.pin-needle {
+  position: absolute; left: 10px; top: 14px; width: 2px; height: 15px;
+  background: linear-gradient(#d9d9d9, #7a7a7a); border-radius: 0 0 1px 1px;
+}
+.pin:hover .pin-head, .pin:focus-visible .pin-head { transform: scale(1.18); }
+
+/* Leaflet popup, restyled to match the site */
+.leaflet-container { font-family: var(--font-body); background: #0b0b0c; }
+.trip-popup .leaflet-popup-content-wrapper {
+  background: var(--surface); color: var(--text); padding: 0; overflow: hidden;
+  border: 1px solid var(--line-strong); border-radius: 12px; box-shadow: 0 12px 32px rgba(0, 0, 0, .55);
+}
+.trip-popup .leaflet-popup-content { margin: 0; line-height: 1.5; }
+.trip-popup .leaflet-popup-tip { background: var(--surface); border: 1px solid var(--line-strong); box-shadow: none; }
+.trip-popup a.leaflet-popup-close-button {
+  top: 8px; right: 8px; width: 26px; height: 26px; border-radius: 50%;
+  background: rgba(14, 14, 15, .72); color: var(--text); font: 18px/26px var(--font-body); text-align: center;
+}
+.trip-popup a.leaflet-popup-close-button:hover { color: var(--accent); background: rgba(14, 14, 15, .9); }
+
+.trip-card-media {
+  aspect-ratio: 4 / 3; background:
+    radial-gradient(var(--dot) 1px, transparent 1px) 0 0 / 14px 14px,
+    linear-gradient(135deg, var(--surface-2), var(--accent-soft));
+}
+.trip-card-media img { width: 100%; height: 100%; object-fit: cover; }
+.trip-card-body { padding: .85rem 1rem 1rem; }
+.trip-card--text .trip-card-body { padding-right: 2.75rem; } /* room for the close button */
+.trip-card-body h3 { font-size: 1.25rem; }
+.trip-card-meta { font-family: var(--font-mono); font-size: .72rem; color: var(--muted); margin-top: .25rem !important; }
+.trip-card-note { color: var(--muted); font-size: .88rem; margin-top: .5rem !important; }
+
+.leaflet-control-zoom.leaflet-bar { border: 1px solid var(--line-strong); border-radius: 10px; overflow: hidden; }
+.leaflet-control-zoom.leaflet-bar a { background: var(--surface); color: var(--text); border-bottom-color: var(--line); }
+.leaflet-control-zoom.leaflet-bar a:hover { background: var(--surface-2); }
+.leaflet-control-attribution.leaflet-control { background: rgba(14, 14, 15, .7); color: var(--muted); }
+.leaflet-control-attribution a { color: var(--text); }
+
+/* Place list under the map */
+.travel-list-wrap { padding: 3rem 0 4rem; }
+.travel-list-title { font-size: 1.5rem; margin-bottom: 1.75rem; }
+.travel-groups { display: grid; gap: 2rem; }
+.travel-group h3 { display: flex; align-items: baseline; gap: .6rem; font-size: 1.05rem; margin-bottom: .8rem; }
+.travel-group-count { font-family: var(--font-mono); font-size: .72rem; font-weight: 400; color: var(--muted); }
+.travel-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: .6rem; }
+.travel-list button {
+  width: 100%; display: flex; align-items: center; gap: .65rem; cursor: pointer;
+  padding: .8rem 1rem; border-radius: 10px; text-align: left;
+  font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--line);
+  transition: border-color .15s, background .15s;
+}
+.travel-list button:hover { border-color: var(--line-strong); background: var(--surface-2); }
+.travel-list-dot { width: .55rem; height: .55rem; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); flex: none; }
+.travel-list-place { font-weight: 500; line-height: 1.35; }
+.travel-list-text { display: flex; flex-direction: column; min-width: 0; }
+.travel-list-region { font-family: var(--font-mono); font-size: .7rem; color: var(--muted); }

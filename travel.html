@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#0e0e0f" />
+  <title>Travel | Tyler Eisner</title>
+  <meta name="description" content="A pin map of the places Tyler Eisner has traveled." />
+  <link rel="icon" type="image/png" href="/assets/web/avatar.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="/"><img class="brand-mark" src="/assets/web/avatar.png" alt="" width="128" height="128" /><span class="brand-name">Tyler Eisner</span></a>
+      <ul class="nav-links">
+        <li><a href="/#experience">Experience</a></li>
+        <li><a href="/#projects">Projects</a></li>
+        <li class="hide-sm"><a href="/#about">About</a></li>
+        <li><a class="nav-cta" href="/assets/Tyler_Eisner_Resume.pdf">Resume</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+    <section class="case-hero travel-hero">
+      <a class="back-link" href="/#projects"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg> All projects</a>
+      <h1>Travel (WIP)</h1>
+      <p class="lead">My parents have a big map in our living room with a pin for every place they've been. This is my version. Click a pin to see where I went. In the future, I plan to add images and more detailed information about each location.</p>
+      <dl class="case-facts travel-stats">
+        <div><dt>Places</dt><dd id="stat-places">–</dd></div>
+        <div><dt>Countries</dt><dd id="stat-countries">–</dd></div>
+        <div><dt>US states</dt><dd id="stat-states">–</dd></div>
+      </dl>
+    </section>
+
+    <section class="travel-map-wrap" aria-label="Travel map">
+      <div id="travel-map" class="travel-map"></div>
+      <p class="travel-map-hint">Click the map to scroll-zoom · drag to pan</p>
+    </section>
+
+    <section class="travel-list-wrap">
+      <h2 class="travel-list-title">All places</h2>
+      <div id="travel-list" class="travel-groups"></div>
+    </section>
+  </main>
+
+  <footer class="contact">
+    <div class="container">
+      <h2>Let's talk.</h2>
+      <a class="contact-email" href="mailto:tylerseisner@gmail.com">tylerseisner@gmail.com</a>
+      <div class="footer-row">
+        <small>© <span id="year">2026</span> Tyler Eisner</small>
+        <div class="socials">
+          <a class="icon-link" href="https://github.com/tyty-04" aria-label="GitHub" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a>
+          <a class="icon-link" href="https://www.linkedin.com/in/tyler-eisner/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+          <a class="icon-link" href="mailto:tylerseisner@gmail.com" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/main.js" defer></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js" integrity="sha384-Ukv1p/xTma6P4/2bY5KzWBw+ydSpXmhCMtyciIQVDJ1RmOxtCYNMF1uXT9T63H67" crossorigin="anonymous"></script>
+  <script src="/travel.js" defer></script>
+</body>
+</html>
