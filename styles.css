@@ -246,6 +246,7 @@ p { margin: 0; }
 /* Hall of Fame page: same covers, as many per category as you like */
 .fav-row.hof-row { grid-template-columns: repeat(auto-fill, minmax(7.5rem, 1fr)); gap: 1.25rem 1rem; }
 .hof-row .fav-title { font-size: .85rem; }
+.hof-note { padding: 2.5rem 0; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
 @media (max-width: 480px) { .fav-row.hof-row { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem .75rem; } }
 
 /* 10) Contact / footer ----------------------------------------------------- */
