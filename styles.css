@@ -210,17 +210,25 @@ p { margin: 0; }
 .project-cta { display: inline-flex; align-items: center; gap: .35rem; font-weight: 600; font-size: .9rem; color: var(--accent); }
 
 /* 9) About ----------------------------------------------------------------- */
+.about-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 4.5rem; align-items: start; }
 .about-text { max-width: 44rem; }
 .about-text p { color: var(--muted); font-size: 1.05rem; }
 .about-text p + p { margin-top: 1rem; }
 .about-text strong { color: var(--text); font-weight: 500; }
 
-/* Favorites: a shelf of covers per category */
-.favorites { margin-top: 3.5rem; padding-top: 2.5rem; border-top: 1px solid var(--line); }
-.favorites-label { font-family: var(--font-display); font-size: 1.35rem; margin-bottom: 1.75rem; }
-.fav-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem 3rem; }
-.fav-group h3 { font-family: var(--font-mono); font-size: .75rem; font-weight: 400; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; margin-bottom: .9rem; }
-.fav-row { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .75rem; }
+/* Favorites: a compact shelf of covers per category, beside the About text */
+.favorites-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
+.favorites-label { font-family: var(--font-display); font-size: 1.35rem; }
+.favorites-link { display: inline-flex; align-items: center; gap: .35rem; font-weight: 600; font-size: .9rem; color: var(--accent); text-decoration: none; }
+.favorites-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+.fav-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem 1.75rem; }
+.fav-group h3 { font-family: var(--font-mono); font-size: .75rem; font-weight: 400; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; margin-bottom: .75rem; }
+@media (max-width: 960px) {
+  .about-layout { grid-template-columns: 1fr; gap: 3rem; }
+  .favorites { padding-top: 2.5rem; border-top: 1px solid var(--line); }
+  .fav-groups { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
+}
+.fav-row { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; }
 .fav-row li { display: flex; flex-direction: column; gap: .2rem; min-width: 0; }
 .fav-row img {
   width: 100%; aspect-ratio: 2 / 3; object-fit: cover; margin-bottom: .35rem;
@@ -231,13 +239,14 @@ p { margin: 0; }
 .fav-row li:hover img { transform: translateY(-3px); border-color: var(--line-strong); }
 .fav-title { font-size: .8rem; font-weight: 500; line-height: 1.3; }
 .fav-sub { font-family: var(--font-mono); font-size: .66rem; color: var(--muted); line-height: 1.3; }
-@media (max-width: 900px) { .fav-groups { grid-template-columns: 1fr; } }
-@media (max-width: 480px) {
-  /* Five across gets too small on phones: let each shelf scroll sideways */
-  .fav-row { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 6.5rem; overflow-x: auto; padding-bottom: .5rem; scroll-snap-type: x proximity; }
-  .fav-row li { scroll-snap-align: start; }
-}
+@media (max-width: 700px) { .fav-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .fav-groups { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .fav-row img { transition: none; } }
+
+/* Hall of Fame page: same covers, as many per category as you like */
+.fav-row.hof-row { grid-template-columns: repeat(auto-fill, minmax(7.5rem, 1fr)); gap: 1.25rem 1rem; }
+.hof-row .fav-title { font-size: .85rem; }
+@media (max-width: 480px) { .fav-row.hof-row { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem .75rem; } }
 
 /* 10) Contact / footer ----------------------------------------------------- */
 .contact { padding: 6rem 0 3rem; border-top: 1px solid var(--line); }
